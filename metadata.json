@@ -1,0 +1,6 @@
+{
+  "name": "AquaPlus",
+  "description": "An AI-powered platform to report and resolve water-related issues in communities",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
