@@ -1,20 +1,50 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# AquaPlus 🚰
 
-# Run and deploy your AI Studio app
+## AI-Powered Community Water Issue Management Platform
 
-This contains everything you need to run your app locally.
+AquaPlus is an AI-powered platform designed to help citizens report, analyze, and resolve local water-related problems such as leakages, damaged taps, pipe issues, and low water pressure.
 
-View your app in AI Studio: https://ai.studio/apps/01a0c87e-89a1-489f-a0a8-4f56b944ac67
+## Problem Statement
 
-## Run Locally
+Community Hero – Hyperlocal Problem Solver
 
-**Prerequisites:**  Node.js
+## Key Features
 
+- AI-powered water issue detection and categorization
+- Smart urgency level analysis
+- Water loss impact estimation
+- Technical recommendations using AI
+- Nearby plumber recommendations
+- Community verification system
+- Issue tracking dashboard
+- Resolution status monitoring
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Technologies Used
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- JavaScript
+- GitHub
+- Google Cloud Run
+
+## Google Technologies Used
+
+- Google AI Studio
+- Gemini AI
+- Google Cloud Run
+
+## Live Application
+
+https://aquaplus-565159796917.asia-southeast1.run.app
+
+## Future Scope
+
+- Real-time image-based issue detection
+- GPS-based plumber matching
+- Expansion to other civic problems like potholes and streetlights
+
+## Impact
+
+AquaPlus helps reduce water wastage, improves complaint reporting, and creates a transparent connection between citizens and local service providers.
